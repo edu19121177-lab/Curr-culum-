@@ -1,0 +1,6 @@
+{
+  "name": "Currículum — Robótica, Domótica y Servicios Tecnológicos",
+  "description": "Currículum web moderno y elegante con formación en el Colegio Nacional E.M.D. Asunción Escalada y experiencia en robótica, domótica y servicios tecnológicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
